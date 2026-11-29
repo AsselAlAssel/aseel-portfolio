@@ -3,7 +3,7 @@ import type { FormEvent } from 'react';
 
 const commandResponses: Record<string, string> = {
   help: 'Try: projects · skills · contact',
-  projects: 'Mohammed Soboh, eDentist.ai, GuruHub, and a social platform.',
+  projects: 'Job Hunter, eDentist.ai, Mohammed Subuh Physics, GuruHub, and a social platform.',
   skills: 'React · Next.js · TypeScript · Tailwind CSS',
   contact: 'aseelalali81@gmail.com',
 };

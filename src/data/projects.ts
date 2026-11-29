@@ -5,28 +5,40 @@ import guruhubImage from '../assets/projects/guruhub.webp';
 
 export const projects: Project[] = [
   {
-    id: 'mohammed-soboh',
+    id: 'mohammed-subuh',
     number: '01',
-    title: 'Mohammed Soboh Education Platform',
+    title: 'Mohammed Subuh Physics',
     category: 'Education / Arabic RTL',
     description:
-      'A responsive education platform for organizing classes, learning content, and student access in one structured experience.',
+      'A physics learning platform for a high-school teacher, with lessons organized by grade and unit, video explanations, downloadable resources, and exams.',
     details:
       'The platform combines structured course content with clear navigation, secure student access, and an Arabic-first interface with full RTL support across desktop and mobile.',
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'MongoDB'],
     image: educationImage,
-    imageAlt: 'Arabic homepage of the Mohammed Soboh physics education platform',
+    imageAlt: 'Arabic homepage of the Mohammed Subuh physics education platform',
     url: 'https://www.mohammedsubuh.com/',
     featured: true,
     preview: 'image',
   },
   {
-    id: 'edentist',
+    id: 'job-hunter',
     number: '02',
+    title: 'Job Hunter',
+    category: 'AI / Job Search',
+    description:
+      'An AI job search app that parses an uploaded CV into a profile, searches 7 remote job boards in parallel, ranks matches with Gemini, and drafts tailored application emails in English or Arabic.',
+    details:
+      'Built with a feature-based architecture, secured API routes using verified Firebase tokens and per-user rate limiting, and tested Firestore security rules.',
+    technologies: ['Next.js', 'TypeScript', 'Firebase', 'Gemini'],
+    preview: 'jobs',
+  },
+  {
+    id: 'edentist',
+    number: '03',
     title: 'eDentist.ai',
     category: 'Healthcare / AI',
     description:
-      'An AI-assisted dental platform for capturing dental images, reviewing detected conditions, and receiving a structured visual report.',
+      'An AI-powered dental platform where users upload photos of their teeth to get a personalized oral health report and book remote consultations with licensed dentists.',
     details:
       'The responsive experience guides users through image capture and upload, then presents tooth-level findings in a clear report flow that makes results easier to review.',
     technologies: ['Next.js', 'TypeScript', 'AI'],
@@ -37,7 +49,7 @@ export const projects: Project[] = [
   },
   {
     id: 'guruhub',
-    number: '03',
+    number: '04',
     title: 'GuruHub',
     category: 'Learning Platform',
     description:
@@ -52,7 +64,7 @@ export const projects: Project[] = [
   },
   {
     id: 'social',
-    number: '04',
+    number: '05',
     title: 'Social Website',
     category: 'Social Platform',
     description:
