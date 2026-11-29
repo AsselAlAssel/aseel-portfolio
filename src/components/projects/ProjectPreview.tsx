@@ -1,4 +1,4 @@
-import { MessageCircle, Users } from 'lucide-react';
+import { Briefcase, MessageCircle, Sparkles, Users } from 'lucide-react';
 import type { Project } from '../../types/portfolio';
 
 interface ProjectPreviewProps {
@@ -18,6 +18,34 @@ export function ProjectPreview({ project }: ProjectPreviewProps) {
           fetchPriority="low"
         />
         <div className="project-image-sheen" aria-hidden="true" />
+      </div>
+    );
+  }
+
+  if (project.preview === 'jobs') {
+    return (
+      <div className="project-preview project-preview-social">
+        <div className="absolute inset-0 cyber-grid opacity-35" aria-hidden="true" />
+        <div className="relative w-full space-y-3">
+          {[92, 84, 71].map((match) => (
+            <div
+              key={match}
+              className="flex items-center gap-3 rounded-2xl border border-border bg-background/75 p-4 shadow-xl"
+            >
+              <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-cyan/15 text-cyan">
+                <Briefcase className="h-4 w-4" />
+              </div>
+              <div className="flex-1 space-y-2">
+                <div className="h-1.5 w-2/3 rounded-full bg-primary/55" />
+                <div className="h-1 w-1/3 rounded-full bg-border" />
+              </div>
+              <span className="inline-flex items-center gap-1 rounded-full border border-violet/30 bg-violet/10 px-2 py-1 font-mono text-[11px] text-violet">
+                <Sparkles className="h-3 w-3" />
+                {match}%
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
     );
   }

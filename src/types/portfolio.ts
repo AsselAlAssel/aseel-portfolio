@@ -10,7 +10,7 @@ export interface Project {
   imageAlt?: string;
   url?: string;
   featured?: boolean;
-  preview: 'image' | 'social';
+  preview: 'image' | 'social' | 'jobs';
 }
 
 export interface Experience {
