@@ -4,7 +4,7 @@ export const experience: Experience[] = [
   {
     id: 'proactive',
     company: 'Proactive Solutions for Management Consultants',
-    role: 'Frontend Engineer (Freelance, Part-time)',
+    role: 'Frontend Engineer (Freelance)',
     period: 'Aug 2026 — Present',
     location: 'Remote',
     description:
